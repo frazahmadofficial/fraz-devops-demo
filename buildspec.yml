@@ -5,6 +5,12 @@ phases:
     commands:
       - echo "Build started"
       - python3 app.py
+      - test -s index.html
+
   post_build:
     commands:
-      - echo "Build completed"
+      - echo "Build phase completed"
+
+artifacts:
+  files:
+    - index.html
